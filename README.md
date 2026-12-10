@@ -11,3 +11,8 @@ Upload your resume and match it with Job Description!
 ## How to Run
 pip install -r requirements.txt
 python App.py
+
+## Test Result
+Resume: Python, Excel, Communication
+Job Description: Python, SQL, Machine Learning
+Result: 33.3% Match, Matched: Python, Missing: SQL, Machine Learning
